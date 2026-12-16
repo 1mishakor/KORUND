@@ -1,7 +1,7 @@
 # KORUND
 
 > **Статус: проект на нулевой отметке.** Кода пока нет — есть спецификация
-> ([spec-v0.1.md](spec-v0.1.md)) и план. Первая веха: интерпретатор.
+> ([docs/spec-v0.1.md](spec-v0.1.md)) и план. Первая веха: интерпретатор.
 
 <p align="center">
   <img src="assets/logo/KORUND-logo.png" alt="Логотип KORUND" width="400">
